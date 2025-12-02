@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    height: 100vh;            
+    margin: 0;                 
+}
+
+.label {
+    display: flex;
+    flex-direction: column;   
+    font-size: 20px;
+    color: #022b35;
+    font-weight: bold;
+    text-align: justify;      
+}
+
+h1 {
+    font-size: 24px;
+    color: #00141a;
+    font-weight: bold;
+    text-align: center;        
+}
+
+#course {
+    font-size: 18px;
+    font-weight: bold;
+    color: #022b35;
+}
+
+</style>
+<body>
+ <h1>
+    <span style="color: #022b35; font-weight: bold ;font-style: italic;" ;>Course </span> Info
+ </h1>
+    <div class="label">
+        <form action="/submit-course-info" method="post">
+        <label for="name">Student name </label>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="course">Course Enrolled </label>
+        <select id="course" name="course">
+            <option value="ai">Artificial Intelligence</option>
+            <option value="ml">Machine Learning</option>
+            <option value="web">Web Technology</option>
+            <option value="cpp">C++ Programming</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+        </form> 
+    </div>
+</body>
+</html>

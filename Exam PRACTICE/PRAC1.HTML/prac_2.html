@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!-- <div style="overflow-x:auto;">
+        <table border="1">
+    <tr>
+      <th>Country</th>
+      <th>Capital</th>
+      <th>Population</th>
+    </tr>
+    <tr>
+      <td>India</td>
+      <td>New Delhi</td>
+      <td>1.4B</td>
+    </tr>
+  </table>
+</div>
+<table border="1">
+  <tr>
+    <td>
+      Outer Cell
+      <table border="1">
+        <tr><td>Inner Table Cell 1</td></tr>
+        <tr><td>Inner Table Cell 2</td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<table border="1" aria-label="Student Grades Table">
+  <caption>Student Grades</caption>
+  <thead>
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">Grade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Ajay</th>
+      <td>A</td>
+    </tr>
+  </tbody>
+</table>-->
+<fieldset>
+  <legend>Personal Info</legend>
+  <label>Name:</label>
+  <input type="text" name="fname" tabindex="1">
+    <input type="text" name="lname" tabindex="2" aria-label="name2">
+</fieldset>
+<form action="submit.php" method="POST" target="_parent">
+  <label for="course">Choose a course:</label><br>
+  <select id="course" name="course"><br><br>
+    <option value="AI">Artificial Intelligence</option>
+    <option value="ML">Machine Learning</option>
+    <option value="DL">Deep Learning</option>
+    <option value="WT">Web Technology</option>
+  </select>
+  <input type="submit" value="Submit">
+  <button type="submit">Submit</button>
+  <input type="text" name="fname" tabindex="1">
+<input type="text" name="lname" tabindex="2"><br><br>
+
+<input type="text" aria-label="name3">
+<div role="alert">Form submission failed!</div>
+
+
+</form>
+
+
+
+
+
+</body>
+</html>

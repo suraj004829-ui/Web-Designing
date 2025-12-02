@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Feedback Form</title>
+</head>
+<body>
+
+  <form action="/submit-feedback" method="post">
+    <fieldset>
+      <legend><b>Personal Information</b></legend>
+
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="course">Course:</label><br>
+      <select id="course" name="course">
+        <option value="ai">Artificial Intelligence</option>
+        <option value="ml">Machine Learning</option>
+        <option value="web">Web Technology</option>
+        <option value="cpp">C++ Programming</option>
+      </select><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>Feedback</b></legend>
+
+      <label for="rating">Rate the course:</label><br>
+      <select id="rating" name="rating">
+        <option value="excellent">Excellent</option>
+        <option value="good">Good</option>
+        <option value="average">Average</option>
+        <option value="poor">Poor</option>
+      </select><br><br>
+
+      <label for="comments">Additional Comments:</label><br>
+      <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Write your feedback here..."></textarea><br><br>
+    </fieldset>
+
+    <button type="submit">Submit Feedback</button>
+    <button type="reset">Reset Form</button>
+  </form>
+
+</body>
+</html>
